@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400&display=swap");
+
+.main {
+  background: url("image2.png") center;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  color: white;
+  font-size: 2.5rem;
+  margin-top: 10px;
+}
+
+.col {
+  width: 1000px;
+  /* height: 100px; */
+  margin: 10px auto;
+  padding-top: 15px;
+  display: flex;
+  color: white;
+  justify-content: center;
+}
+
+.col div {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+}
+
+input {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: transparent;
+  border-radius: 10px;
+  height: 50px;
+  width: 60%;
+  text-align: center;
+  font-size: 40px;
+}
